@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Cyber Identity Cipher</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="background-grid"></div>
+
+    <div class="terminal">
+        <div class="header">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="title">CYBER IDENTITY CIPHER</span>
+        </div>
+
+        <div class="content">
+            <p class="tagline">Secure your student identity using Caesar Cipher encryption</p>
+
+            <div class="field">
+                <label>FULL NAME</label>
+                <input id="name" type="text" placeholder="JUAN DELA CRUZ">
+            </div>
+
+            <div class="row">
+                <div class="field">
+                    <label>YEAR</label>
+                    <input id="year" type="number" placeholder="1–4">
+                </div>
+                <div class="field">
+                    <label>COURSE</label>
+                    <input id="course" type="text" placeholder="BSIT">
+                </div>
+            </div>
+
+            <div class="field">
+                <label>ENCRYPTION KEY (1–25)</label>
+                <input id="key" type="number" placeholder="3">
+            </div>
+
+            <div class="actions">
+                <button class="encrypt" onclick="encrypt()">ENCRYPT</button>
+                <button class="decrypt" onclick="decrypt()">DECRYPT</button>
+            </div>
+
+            <p id="msg" class="error"></p>
+
+            <div class="output-box">
+                <span>INPUT TEXT</span>
+                <pre id="text"></pre>
+            </div>
+
+            <div class="output-box glow">
+                <span>OUTPUT RESULT</span>
+                <pre id="output"></pre>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
